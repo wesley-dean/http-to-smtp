@@ -1,0 +1,15 @@
+services:
+  email-api:
+    image: email-api:0.2.0
+    env_file:
+      - email-api.env
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    init: true
+    stop_grace_period: 65s
+    restart: unless-stopped

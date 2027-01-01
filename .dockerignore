@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!requirements.txt
+!email_api/
+!email_api/*.py
+email_api/__pycache__/
