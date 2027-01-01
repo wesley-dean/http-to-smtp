@@ -13,6 +13,14 @@ I encourage you to read this project's CONTRIBUTING policy
 To ensure a welcoming environment for all of our project, I request that
 all contributors should adhere to the [code of conduct](CODE_OF_CONDUCT.md).
 
+## Coding standards
+
+Before submitting changes, read and follow the applicable
+[coding standards](doc/standards/) and [current decisions](doc/adr/README.md).
+Accepted repository-specific ADRs and explicit local policy may refine or
+supersede the shared standards.  Do not modify the imported standards locally;
+propose project-specific exceptions through the normal review process.
+
 ## Public domain
 
 This project is in the public domain within the United States, and copyright
