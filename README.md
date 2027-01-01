@@ -201,6 +201,12 @@ Read the [current decisions](doc/adr/README.md), relevant ADRs, and applicable
 standards before making changes.  Do not alter the imported standards locally;
 record project-specific refinements through the repository's governance process.
 
+## Agent integrations
+
+See [Agent integrations](doc/integrations/README.md) for configuring Open WebUI
+with Open Terminal and OpenClaw, including a shared command, example skill,
+credential isolation, and verification procedures.
+
 ## Development and testing
 
 ```bash
