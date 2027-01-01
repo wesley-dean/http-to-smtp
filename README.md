@@ -186,6 +186,21 @@ The gateway makes no submission retries.  A timeout or disconnect after entering
 - The health check is liveness only, not assurance that SMTP is operational.
 - For strict reproducibility, pin the base image by a verified registry digest when adopting the project and perform dependency/image vulnerability and license review before deploying.  No license is assigned by this scaffold; choose one as repository owner.
 
+## Coding standards and governance
+
+This repository adopts released standards from
+[wesley-dean/coding_standards](https://github.com/wesley-dean/coding_standards).
+The complete, committed snapshot is under [doc/standards/](doc/standards/);
+[.codingstandardrc](.codingstandardrc) records the exact release and archive
+SHA-256 digest.  Applicable standards are governing requirements, subject to
+accepted repository-specific ADRs and explicit local policy.  The complete
+library includes language-specific material that may not apply to this project,
+and its examples are illustrative unless an applicable standard says otherwise.
+
+Read the [current decisions](doc/adr/README.md), relevant ADRs, and applicable
+standards before making changes.  Do not alter the imported standards locally;
+record project-specific refinements through the repository's governance process.
+
 ## Development and testing
 
 ```bash
